@@ -1,0 +1,96 @@
+{
+  "akina-speedstars": {
+    "nombre": "秋名スピードスターズ",
+    "zona": "秋名山（群馬県）",
+    "descripcion": "友人たちで結成された秋名のローカルチーム。趣味として練習し、シリーズ初期のいくつかのバトルを主催している。"
+  },
+  "akagi-redsuns": {
+    "nombre": "赤城レッドサンズ",
+    "zona": "赤城山（群馬県）",
+    "descripcion": "群馬で最も尊敬されるチームの一つ、高橋兄弟が率いる。規律と卓越した技術で知られている。"
+  },
+  "myogi-nightkids": {
+    "nombre": "妙義ナイトキッズ",
+    "zona": "妙義山（群馬県）",
+    "descripcion": "夜間レースに特化したアグレッシブなチーム。威圧的な運転スタイルと山岳地帯で知られている。"
+  },
+  "project-d": {
+    "nombre": "プロジェクトD",
+    "zona": "群馬県全域",
+    "descripcion": "頭文字Dで最も有名なチーム、高橋兄弟が率いる。群馬県のすべてのチームを倒すことが目標だった。"
+  },
+  "emperor": {
+    "nombre": "エンペラー",
+    "zona": "いろは坂（栃木県）",
+    "descripcion": "テクニカルな下りに特化したエリートチーム。いろは坂のカーブでの傲慢さと優れたスキルで知られている。"
+  },
+  "purple-shadow": {
+    "nombre": "パープルシャドウ",
+    "zona": "赤城（群馬県）",
+    "descripcion": "夜間レースに特化した神秘的なチーム。山で影のように現れては消えることで知られている。"
+  },
+  "toudou-juku": {
+    "nombre": "東堂塾",
+    "zona": "箱根スカイライン（神奈川県）",
+    "descripcion": "エリートドライバーを育成するプロの運転学校。学術理論と集中的なサーキット練習を組み合わせている。"
+  },
+  "sidewinder": {
+    "nombre": "サイドワインダー",
+    "zona": "神奈川（ベイエリア）",
+    "descripcion": "神奈川の高レベルチーム、強力な組織と資源を持つ。"
+  },
+  "characters": {
+    "Takumi Fujiwara": {
+      "nombre": "藤原拓海",
+      "apodo": "ハチロクの幽霊"
+    },
+    "Ryosuke Takahashi": {
+      "nombre": "高橋涼介",
+      "apodo": "赤城の白い彗星"
+    },
+    "Keisuke Takahashi": {
+      "nombre": "高橋啓介",
+      "apodo": "ロータリーブラザー"
+    },
+    "Bunta Fujiwara": {
+      "nombre": "藤原文太",
+      "apodo": "秋名の幽霊"
+    },
+    "Keiichi Tsuchiya": {
+      "nombre": "土屋圭市",
+      "apodo": "ドリフトキング"
+    },
+    "Kunimitsu Takahashi": {
+      "nombre": "高橋国光",
+      "apodo": "ドリフトの侍"
+    },
+    "Go Hojo": {
+      "nombre": "後藤豪",
+      "apodo": "Go"
+    },
+    "Rin Hojo": {
+      "nombre": "後藤凛",
+      "apodo": "Rin"
+    },
+    "Shinji Inui": {
+      "nombre": "乾信司",
+      "apodo": "Shinji"
+    },
+    "Kyōichi Sudō": {
+      "nombre": "須藤京一",
+      "apodo": "エンペラー"
+    },
+    "Kenta Nakamura": {
+      "nombre": "中村健太",
+      "apodo": "健太"
+    },
+    "Takeshi Nakazato": {
+      "nombre": "中里毅",
+      "apodo": "中里"
+    },
+    "Shingo Shoji": {
+      "nombre": "庄司真子",
+      "apodo": "真子"
+    }
+  }
+}

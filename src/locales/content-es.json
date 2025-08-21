@@ -1,0 +1,481 @@
+{
+  "teams": {
+    "akina-speedstars": {
+      "historia": "Fundado por Koichiro Iketani como un grupo de amigos apasionados por el automovilismo. Aunque no son profesionales, su conocimiento del Monte Akina los convierte en oponentes formidables en su territorio.",
+      "filosofia": "Amistad y pasión por la conducción. Priorizan la diversión y el compañerismo sobre la competencia feroz.",
+      "members": {
+        "0": {
+          "biografia": "Estudiante universitario que lidera el equipo por su experiencia y conocimiento del Monte Akina. Aunque no es el piloto más rápido, su comprensión de la ruta lo hace valioso.",
+          "curiosidades": [
+            "Trabaja en una gasolinera local",
+            "Es fanático de las carreras de Fórmula 1",
+            "Sueña con convertirse en piloto profesional"
+          ],
+          "logros": [
+            "Fundador del equipo Akina Speed Stars",
+            "Conocimiento experto del Monte Akina"
+          ],
+          "especialidad": "Conducción técnica en curvas cerradas",
+          "estilo": "Precavido y analítico",
+          "coche": {
+            "modificaciones": ["Suspensión deportiva", "Frenos mejorados", "Neumáticos de competición"]
+          }
+        },
+        "1": {
+          "biografia": "Estudiante universitario y entusiasta de las carreras. Kenji es conocido por su conducción agresiva y su pasión por la velocidad en rectas.",
+          "curiosidades": [
+            "Fanático de la velocidad máxima",
+            "Conduce un 180SX modificado",
+            "Le gusta competir en rectas"
+          ],
+          "logros": [
+            "Mejora constante en sus habilidades",
+            "Dedicación al equipo"
+          ],
+          "especialidad": "Velocidad en rectas",
+          "estilo": "Agresivo y directo"
+        }
+      }
+    },
+    "akagi-redsuns": {
+      "historia": "Equipo fundado por Ryosuke Takahashi, especializado en técnicas de subida y análisis técnico. Su filosofía se basa en la perfección técnica y el análisis sistemático de cada carrera.",
+      "filosofia": "Perfección técnica a través del análisis y la práctica. Cada derrota es una oportunidad de aprendizaje.",
+      "members": {
+        "0": {
+          "biografia": "El líder intelectual de los RedSuns, Ryosuke es un estratega brillante que analiza cada detalle para perfeccionar la técnica. Su FC3S blanco es el coche más técnicamente avanzado del equipo.",
+          "especialidad": "Análisis técnico y estrategia",
+          "estilo": "Preciso y calculador",
+          "curiosidades": [
+            "Estudió medicina en la universidad",
+            "Es un genio del análisis de datos",
+            "Crea simulaciones por ordenador de las carreras",
+            "Su apodo 'Cometa Blanco de Akagi' es legendario",
+            "Tiene un laboratorio móvil para análisis en tiempo real",
+            "Es extremadamente disciplinado y sistemático",
+            "Su coche es el más técnicamente avanzado",
+            "Desarrolla teorías sobre la conducción perfecta"
+          ],
+          "logros": [
+            "Fundador del Project D",
+            "Estratega principal del equipo",
+            "Especialista en técnicas de subida",
+            "Creador del sistema de análisis de datos",
+            "Líder de los Akagi RedSuns",
+            "Desarrolla técnicas de drifting revolucionarias",
+            "Mentor de múltiples pilotos",
+            "Establece estándares técnicos en el drifting"
+          ]
+        },
+        "1": {
+          "biografia": "El hermano menor de Ryosuke y especialista en subidas de los RedSuns. Keisuke es conocido por su estilo agresivo y su FD3S amarillo, que es el coche más llamativo del equipo.",
+          "especialidad": "Velocidad y potencia en subidas",
+          "estilo": "Agresivo y directo",
+          "curiosidades": [
+            "Es el más impetuoso del equipo",
+            "Tiene una rivalidad amistosa con Takumi",
+            "Es muy popular entre las chicas",
+            "Su coche es el más llamativo del equipo",
+            "Tiene un temperamento explosivo",
+            "Es extremadamente competitivo",
+            "Respeta mucho a su hermano Ryosuke",
+            "Su estilo de conducción es opuesto al de Takumi"
+          ],
+          "logros": [
+            "Especialista en subidas del Project D",
+            "Piloto más agresivo del equipo",
+            "Rival principal de Takumi",
+            "Especialista en técnicas de subida",
+            "Líder de los Akagi RedSuns",
+            "Desarrolla técnicas de drifting únicas",
+            "Gana múltiples carreras en subidas",
+            "Se convierte en mentor de pilotos más jóvenes"
+          ]
+        },
+        "2": {
+          "biografia": "El miembro más joven del equipo, Kenta es un piloto prometedor que aprende constantemente de los hermanos Takahashi. Su S14 es más modesto pero muy manejable.",
+          "especialidad": "Conducción equilibrada",
+          "estilo": "Consistente y confiable",
+          "curiosidades": [
+            "Es el más joven del equipo",
+            "Admira mucho a los hermanos Takahashi",
+            "Trabaja en un taller de Mazda"
+          ],
+          "logros": [
+            "Piloto de apoyo confiable",
+            "Mejora constante en sus habilidades"
+          ]
+        }
+      }
+    },
+    "emperor": {
+      "historia": "Equipo fundado por Kyōichi Sudō, especializado en coches de tracción integral. Su filosofía se basa en la precisión técnica y la disciplina, utilizando exclusivamente Lancer Evolution.",
+      "filosofia": "Precisión técnica y disciplina. La tracción integral es superior y debe ser dominada completamente.",
+      "members": {
+        "0": {
+          "biografia": "El líder disciplinado del Emperor, Sudō es un piloto técnico que cree firmemente en la superioridad de la tracción integral. Su Evo III es el coche más avanzado del equipo.",
+          "especialidad": "Conducción con tracción integral",
+          "estilo": "Preciso y disciplinado",
+          "curiosidades": [
+            "Fanático de los Mitsubishi Evolution",
+            "Extremadamente disciplinado y metódico",
+            "Cree en la superioridad de la tracción integral"
+          ],
+          "logros": [
+            "Líder del equipo Emperor",
+            "Especialista en tracción integral",
+            "Maestro de la precisión técnica"
+          ]
+        }
+      }
+    },
+    "myogi-nightkids": {
+      "historia": "Equipo fundado por Takeshi Nakazato, conocido por su estilo agresivo y competitivo. Son especialistas en el Monte Myogi y tienen una rivalidad histórica con los equipos de Akina.",
+      "filosofia": "Victoria a toda costa. La agresividad y la intimidación son parte de su estrategia.",
+      "members": {
+        "0": {
+          "biografia": "El líder agresivo del equipo, Nakazato es conocido por su estilo intimidante y su GT-R negro. Su coche es el más potente del equipo, pero a veces su agresividad le juega en contra.",
+          "especialidad": "Potencia bruta y velocidad",
+          "estilo": "Agresivo e intimidante",
+          "curiosidades": [
+            "Es el piloto más agresivo de la serie",
+            "Tiene un temperamento explosivo",
+            "Es muy competitivo y no acepta derrotas fácilmente"
+          ],
+          "logros": [
+            "Líder del equipo Myogi Night Kids",
+            "Especialista en el Monte Myogi",
+            "Piloto más agresivo de la serie"
+          ]
+        },
+        "1": {
+          "biografia": "El miembro más joven del equipo, Shingo es un piloto técnico que complementa el estilo agresivo de Nakazato. Su Civic verde es muy manejable en las curvas.",
+          "especialidad": "Conducción técnica en curvas",
+          "estilo": "Preciso y técnico",
+          "curiosidades": [
+            "Es el más joven del equipo",
+            "Tiene un estilo más técnico que Nakazato",
+            "Es más tranquilo que su líder"
+          ],
+          "logros": [
+            "Piloto de apoyo técnico",
+            "Especialista en curvas"
+          ]
+        }
+      }
+    },
+    "project-d": {
+      "historia": "Proyecto fundado por Ryosuke Takahashi después de la disolución de los Akagi RedSuns. El objetivo es crear el equipo definitivo de drifting, combinando la técnica de Ryosuke, la velocidad de Keisuke y el talento natural de Takumi.",
+      "filosofia": "Perfección técnica a través de la especialización. Cada piloto tiene un rol específico y se enfoca en perfeccionarlo.",
+      "members": {
+        "0": {
+          "biografia": "El cerebro del Project D, Ryosuke es un estratega brillante que analiza cada carrera para perfeccionar la técnica del equipo. Su FC3S blanco es el coche más técnicamente avanzado.",
+          "especialidad": "Análisis técnico y estrategia",
+          "estilo": "Preciso y calculador",
+          "curiosidades": [
+            "Estudió medicina en la universidad",
+            "Es un genio del análisis de datos",
+            "Crea simulaciones por ordenador de las carreras",
+            "Tiene un laboratorio móvil para análisis en tiempo real"
+          ],
+          "logros": [
+            "Fundador del Project D",
+            "Estratega principal del equipo",
+            "Especialista en subidas",
+            "Creador del sistema de análisis de datos"
+          ]
+        },
+        "1": {
+          "biografia": "El piloto estrella del Project D, Takumi tiene un talento natural para el drifting que complementa perfectamente la técnica de Ryosuke. Su AE86 es legendario por su manejo en las bajadas.",
+          "especialidad": "Drift en curvas cerradas y bajadas",
+          "estilo": "Natural e instintivo",
+          "curiosidades": [
+            "Reparte tofu todas las mañanas",
+            "Aprendió a conducir en secreto con su padre",
+            "No tiene interés en las carreras hasta conocer a Natsuki",
+            "Su técnica es completamente instintiva"
+          ],
+          "logros": [
+            "Especialista en bajadas del Project D",
+            "Maestría del drift en curvas cerradas",
+            "Derrota a múltiples equipos de élite",
+            "Técnica de drifting natural e instintiva"
+          ]
+        },
+        "2": {
+          "biografia": "Takumi Fujiwara es el protagonista absoluto de Initial D. Hijo de Bunta Fujiwara, propietario de la tienda de tofu Fujiwara Tofu Shop, Takumi ha estado repartiendo tofu todas las mañanas desde los 13 años, conduciendo por el Monte Akina en su Toyota AE86 Trueno. Aunque inicialmente no tiene interés en las carreras callejeras, su vida cambia cuando conoce a Natsuki Mogi y se ve envuelto en el mundo del drifting. Su técnica de conducción es completamente natural e instintiva, aprendida durante años de repartir tofu en condiciones adversas.",
+          "curiosidades": [
+            "Reparte tofu todas las mañanas desde los 13 años",
+            "Aprendió a conducir en secreto con su padre",
+            "No tiene interés en las carreras hasta conocer a Natsuki",
+            "Su técnica es completamente instintiva y natural",
+            "Conoce el Monte Akina mejor que nadie",
+            "Es extremadamente tímido y reservado",
+            "Tiene una relación complicada con su padre",
+            "Su AE86 es apodado 'Hachi-Roku' (8-6 en japonés)"
+          ],
+          "logros": [
+            "Derrota a Keisuke Takahashi en el Monte Akina",
+            "Maestría del drift en curvas cerradas",
+            "Conocimiento instintivo del Monte Akina",
+            "Derrota a múltiples equipos de élite",
+            "Se convierte en especialista en bajadas del Project D",
+            "Desarrolla técnicas de drifting únicas",
+            "Gana el respeto de toda la comunidad del drift"
+          ],
+          "especialidad": "Drift en curvas cerradas",
+          "estilo": "Natural e instintivo",
+          "coche": {
+            "modificaciones": ["Suspensión TRD", "Frenos TRD", "Neumáticos de competición", "Escape deportivo"]
+          }
+        }
+      }
+    },
+    "sidewinder": {
+      "historia": "Equipo de élite de Kanagawa fundado por Go Hojo, conocido por su estructura profesional y recursos. Son considerados uno de los equipos más fuertes de la región. El equipo utiliza tecnología de vanguardia y abundantes recursos financieros para luchar de una manera que los distingue de otros equipos. Particularmente usan máquinas de última generación como el GT-R R35, persiguiendo la victoria a través del análisis de datos y enfoques científicos.",
+      "filosofia": "Profesionalismo y recursos. La victoria se logra con preparación y recursos adecuados. Construyen una superioridad abrumadora a través del poder de la tecnología y la financiación, formulando estrategias con juicio calmado no afectado por las emociones.",
+      "members": {
+        "0": {
+          "biografia": "El líder profesional del Sidewinder, Go es un piloto experimentado que utiliza recursos y tecnología para ganar. Su GT-R R35 es el coche más avanzado de la serie. Frío y calculador, se acerca a las carreras con una metodología científica no afectada por las emociones. Con abundante financiación y tecnología de vanguardia a su disposición, compite con estrategias que lo distinguen de otros equipos.",
+          "especialidad": "Análisis de datos y tecnología",
+          "estilo": "Profesional y calculador",
+          "curiosidades": [
+            "Utiliza la tecnología más avanzada",
+            "Tiene acceso a recursos ilimitados",
+            "Enfoque científico de la conducción",
+            "No se deja llevar por las emociones",
+            "Estratega metódico y sistemático",
+            "Utiliza análisis de datos en tiempo real",
+            "Tiene un equipo de ingenieros",
+            "Su coche es el más tecnológicamente avanzado"
+          ],
+          "logros": [
+            "Líder del equipo Sidewinder",
+            "Especialista en tecnología avanzada",
+            "Maestro del análisis de datos",
+            "Pionero en enfoques científicos",
+            "Utiliza recursos de élite",
+            "Desarrolla estrategias innovadoras",
+            "Mantiene un equipo profesional",
+            "Establece nuevos estándares tecnológicos"
+          ]
+        },
+        "1": {
+          "biografia": "El segundo al mando del Sidewinder, Rin es un piloto técnico que complementa el estilo de Go. Su enfoque es más emocional pero igualmente efectivo, utilizando la tecnología del equipo para maximizar su rendimiento.",
+          "especialidad": "Conducción técnica con tecnología",
+          "estilo": "Técnico y emocional",
+          "curiosidades": [
+            "Hermana de Go Hojo",
+            "Más emocional que su hermano",
+            "Utiliza la tecnología del equipo",
+            "Complementa el estilo de Go",
+            "Especialista en curvas técnicas",
+            "Tiene un enfoque más artístico",
+            "Utiliza análisis de datos",
+            "Es muy competitiva"
+          ],
+          "logros": [
+            "Segundo al mando del Sidewinder",
+            "Especialista en curvas técnicas",
+            "Utiliza tecnología avanzada",
+            "Complementa el liderazgo de Go",
+            "Mantiene el equilibrio del equipo",
+            "Desarrolla técnicas híbridas",
+            "Especialista en análisis de datos",
+            "Contribuye a la estrategia del equipo"
+          ]
+        },
+        "2": {
+          "biografia": "El técnico del equipo Sidewinder, Shinji es responsable de mantener y optimizar todos los vehículos. Su conocimiento técnico es fundamental para el éxito del equipo, asegurando que cada coche esté en perfectas condiciones.",
+          "especialidad": "Mantenimiento y optimización técnica",
+          "estilo": "Técnico y meticuloso",
+          "curiosidades": [
+            "Especialista en mecánica",
+            "Responsable de todos los vehículos",
+            "Trabaja en la sombra",
+            "Es muy meticuloso",
+            "Conoce cada detalle de los coches",
+            "Optimiza el rendimiento",
+            "Es el héroe anónimo del equipo",
+            "Tiene años de experiencia"
+          ],
+          "logros": [
+            "Técnico principal del Sidewinder",
+            "Mantiene todos los vehículos",
+            "Optimiza el rendimiento",
+            "Especialista en mecánica",
+            "Asegura la fiabilidad del equipo",
+            "Contribuye al éxito técnico",
+            "Mantiene estándares de calidad",
+            "Es el pilar técnico del equipo"
+          ]
+        }
+      }
+    },
+    "purple-shadow": {
+      "historia": "Equipo legendario formado por dos pilotos veteranos conocidos por sus apodos: God Hand y God Foot. Son considerados los mejores pilotos de sus respectivas especialidades.",
+      "filosofia": "Maestría técnica absoluta. Cada piloto se especializa en una técnica específica hasta dominarla completamente.",
+      "members": {
+        "0": {
+          "biografia": "El God Hand, Joshima es un maestro de las técnicas de mano y el control del volante. Su S2000 púrpura es reconocible por su precisión en las curvas.",
+          "especialidad": "Técnicas de mano y control del volante",
+          "estilo": "Preciso y técnico",
+          "curiosidades": [
+            "Es conocido como el God Hand",
+            "Especialista en técnicas de mano",
+            "Tiene años de experiencia en competición"
+          ],
+          "logros": [
+            "Maestro de las técnicas de mano",
+            "Piloto veterano legendario",
+            "Especialista en control del volante"
+          ]
+        },
+        "1": {
+          "biografia": "El God Foot, Hoshino es un maestro de las técnicas de pie y el control del embrague. Su GT-R púrpura es reconocible por su potencia y precisión.",
+          "especialidad": "Técnicas de pie y control del embrague",
+          "estilo": "Preciso y técnico",
+          "curiosidades": [
+            "Es conocido como el God Foot",
+            "Especialista en técnicas de pie",
+            "Tiene décadas de experiencia en competición"
+          ],
+          "logros": [
+            "Maestro de las técnicas de pie",
+            "Piloto veterano legendario",
+            "Especialista en control del embrague"
+          ]
+        }
+      }
+    },
+    "toudou-juku": {
+      "historia": "Escuela de conducción fundada para enseñar técnicas avanzadas de conducción con tracción delantera (FF). Sus graduados son conocidos por su maestría técnica.",
+      "filosofia": "Educación y perfección técnica. La tracción delantera puede ser dominada con la técnica correcta.",
+      "members": {
+        "0": {
+          "biografia": "El instructor principal de la Escuela Toudou, Ninomiya es un maestro de las técnicas de tracción delantera. Su Civic Type R es el coche de demostración de la escuela.",
+          "especialidad": "Técnicas de tracción delantera",
+          "estilo": "Educativo y técnico",
+          "curiosidades": [
+            "Es instructor de la Escuela Toudou",
+            "Especialista en técnicas de tracción delantera",
+            "Tiene un enfoque educativo de la conducción"
+          ],
+          "logros": [
+            "Instructor principal de la Escuela Toudou",
+            "Maestro de las técnicas de tracción delantera",
+            "Formador de pilotos técnicos"
+          ]
+        },
+        "1": {
+          "biografia": "El instructor asistente de la Escuela Toudou, Smiley es un instructor técnico que complementa a Ninomiya. Su Integra Type R es el coche de demostración secundario.",
+          "especialidad": "Técnicas de tracción delantera",
+          "estilo": "Educativo y técnico",
+          "curiosidades": [
+            "Es instructor asistente de la Escuela Toudou",
+            "Especialista en técnicas de tracción delantera",
+            "Tiene un enfoque educativo de la conducción"
+          ],
+          "logros": [
+            "Instructor asistente de la Escuela Toudou",
+            "Especialista en técnicas de tracción delantera",
+            "Formador de pilotos técnicos"
+          ]
+        }
+      }
+    }
+  },
+  "legends": {
+    "keiichi-tsuchiya": {
+      "biografia": "Conocido como el 'Drift King', Keiichi Tsuchiya es la figura más importante en la popularización del drifting moderno. Nacido en 1956 en Gunma, revolucionó la técnica del drifting en las carreteras de montaña de Japón durante la década de 1980.",
+      "logros": [
+        "Pionero del drifting moderno",
+        "Fundador de la D1 Grand Prix",
+        "Influencia en Initial D",
+        "Leyenda del automovilismo japonés"
+      ],
+      "curiosidades": [
+        "Nacido en 1956 en Gunma",
+        "Conocido como 'Drift King'",
+        "Revolucionó el drifting en los 80",
+        "Influenció la creación de Initial D"
+      ],
+      "especialidad": "Drifting en carreteras de montaña",
+      "estilo": "Natural y revolucionario",
+      "personalidad": "Pionero y visionario del drifting, Tsuchiya combinó técnica y creatividad para crear un nuevo estilo de conducción. Su enfoque natural y su capacidad para sentir el coche lo convirtieron en una leyenda.",
+      "filosofia": "El drifting es un arte que requiere sentir el coche y la carretera. La técnica debe ser natural, no forzada.",
+      "trayectoria": "Comenzó en las carreteras de montaña de Gunma, desarrollando técnicas que luego se popularizaron mundialmente. Su influencia en Initial D es fundamental para la autenticidad de la serie.",
+      "influencia": "Revolucionó el drifting japonés y estableció los fundamentos para el deporte moderno. Su legado continúa en la D1 Grand Prix y en series como Initial D.",
+      "relacionInitialD": "Tsuchiya fue consultor técnico de Initial D, asegurando que las técnicas de drifting mostradas fueran auténticas y precisas.",
+      "legado": "Su legado incluye la popularización del drifting, la creación de la D1 Grand Prix, y su influencia en la cultura automotriz japonesa y mundial.",
+      "coche": {
+        "apodo": "AE86 Trueno",
+        "marca": "Toyota",
+        "modelo": "Sprinter Trueno GT-APEX",
+        "chasis": "AE86",
+        "motor": "4A-GEU",
+        "potencia": "130 CV",
+        "traccion": "Trasera",
+        "transmision": "Manual de 5 velocidades",
+        "color": "Blanco",
+        "año": "1986",
+        "modificaciones": [
+          "Suspensión deportiva",
+          "Frenos mejorados",
+          "Neumáticos de competición",
+          "Escape deportivo",
+          "Diferencial de deslizamiento limitado"
+        ]
+      },
+      "nacionalidad": "Japonés",
+      "fechaNacimiento": "29 de enero de 1956",
+      "altura": "1.75m",
+      "peso": "70kg"
+    },
+    "kunimitsu-takahashi": {
+      "biografia": "Kunimitsu Takahashi fue un piloto legendario de motociclismo y automovilismo japonés, nacido en 1940. Conocido como 'Kuni-san', fue pionero en múltiples disciplinas y estableció estándares que aún se mantienen en el deporte japonés.",
+      "logros": [
+        "Campeón de motociclismo japonés",
+        "Pionero del automovilismo japonés",
+        "Fundador de equipos de competición",
+        "Leyenda del deporte motor japonés"
+      ],
+      "curiosidades": [
+        "Nacido en 1940 en Japón",
+        "Conocido como 'Kuni-san'",
+        "Pionero en múltiples disciplinas",
+        "Fundador de equipos legendarios"
+      ],
+      "especialidad": "Múltiples disciplinas motoras",
+      "estilo": "Versátil y pionero",
+      "personalidad": "Takahashi fue un visionario del deporte motor japonés, combinando talento natural con innovación técnica. Su capacidad para adaptarse a diferentes disciplinas lo convirtió en una figura legendaria.",
+      "filosofia": "La excelencia en el deporte motor requiere versatilidad y constante innovación. Cada disciplina tiene algo que enseñar.",
+      "trayectoria": "Comenzó en motociclismo, donde estableció récords y estándares. Luego se expandió al automovilismo, fundando equipos y desarrollando talentos jóvenes.",
+      "influencia": "Su influencia en el deporte motor japonés es incalculable. Estableció estándares de excelencia y abrió caminos para futuras generaciones.",
+      "relacionInitialD": "Aunque no aparece directamente en Initial D, su legado en el deporte motor japonés influenció la creación de la serie y sus equipos.",
+      "legado": "Su legado incluye la fundación de equipos legendarios, el desarrollo de talentos jóvenes, y la establecimiento de estándares de excelencia en el deporte motor japonés.",
+      "coche": {
+        "apodo": "Múltiples vehículos",
+        "marca": "Varias marcas",
+        "modelo": "Diferentes modelos",
+        "chasis": "Múltiples chasis",
+        "motor": "Diferentes motores",
+        "potencia": "Variada",
+        "traccion": "Múltiples tipos",
+        "transmision": "Diferentes tipos",
+        "color": "Múltiples colores",
+        "año": "Diferentes años",
+        "modificaciones": [
+          "Configuraciones de competición",
+          "Sistemas de seguridad",
+          "Optimizaciones de rendimiento",
+          "Configuraciones específicas por disciplina"
+        ]
+      },
+      "nacionalidad": "Japonés",
+      "fechaNacimiento": "29 de enero de 1940",
+      "fechaFallecimiento": "16 de marzo de 2009",
+      "altura": "1.75m",
+      "peso": "70kg"
+    }
+  }
+}

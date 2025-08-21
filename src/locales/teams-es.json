@@ -1,0 +1,96 @@
+{
+  "akina-speedstars": {
+    "nombre": "Akina Speed Stars",
+    "zona": "Monte Akina (Gunma)",
+    "descripcion": "Equipo local de Akina formado por amigos. Suelen practicar por afición y son anfitriones de varios duelos tempranos de la serie."
+  },
+  "akagi-redsuns": {
+    "nombre": "Akagi RedSuns",
+    "zona": "Monte Akagi (Gunma)",
+    "descripcion": "Uno de los equipos más respetados de Gunma, liderado por los hermanos Takahashi. Conocidos por su disciplina y técnica excepcional."
+  },
+  "myogi-nightkids": {
+    "nombre": "Myogi NightKids",
+    "zona": "Monte Myogi (Gunma)",
+    "descripcion": "Equipo agresivo especializado en carreras nocturnas. Conocidos por su estilo de conducción intimidante y su territorio montañoso."
+  },
+  "project-d": {
+    "nombre": "Project D",
+    "zona": "Toda la prefectura de Gunma",
+    "descripcion": "El equipo más famoso de Initial D, liderado por los hermanos Takahashi. Su objetivo era derrotar a todos los equipos de la prefectura de Gunma."
+  },
+  "emperor": {
+    "nombre": "Emperor",
+    "zona": "Irohazaka (Tochigi)",
+    "descripcion": "Equipo de élite especializado en descensos técnicos. Conocidos por su arrogancia y habilidades superiores en las curvas de Irohazaka."
+  },
+  "purple-shadow": {
+    "nombre": "Purple Shadow",
+    "zona": "Akagi (Gunma)",
+    "descripcion": "Equipo misterioso especializado en carreras nocturnas. Conocidos por aparecer y desaparecer como sombras en la montaña."
+  },
+  "toudou-juku": {
+    "nombre": "Toudou Juku",
+    "zona": "Enna Skyline (Kanagawa)",
+    "descripcion": "Escuela de conducción profesional que forma pilotos de élite. Combinan teoría académica con práctica intensiva en circuito."
+  },
+  "sidewinder": {
+    "nombre": "Sidewinder",
+    "zona": "Kanagawa (área de la Bahía)",
+    "descripcion": "Equipo de alto nivel en Kanagawa, con fuerte estructura y recursos."
+  },
+  "characters": {
+    "Takumi Fujiwara": {
+      "nombre": "Takumi Fujiwara",
+      "apodo": "El Fantasma del AE86"
+    },
+    "Ryosuke Takahashi": {
+      "nombre": "Ryosuke Takahashi",
+      "apodo": "El Cerebro Blanco de Akagi"
+    },
+    "Keisuke Takahashi": {
+      "nombre": "Keisuke Takahashi",
+      "apodo": "Rotary Brother"
+    },
+    "Bunta Fujiwara": {
+      "nombre": "Bunta Fujiwara",
+      "apodo": "El Fantasma de Akina"
+    },
+    "Keiichi Tsuchiya": {
+      "nombre": "Keiichi Tsuchiya",
+      "apodo": "Drift King"
+    },
+    "Kunimitsu Takahashi": {
+      "nombre": "Kunimitsu Takahashi",
+      "apodo": "Samurái del Drift"
+    },
+    "Go Hojo": {
+      "nombre": "Go Hojo",
+      "apodo": "Go"
+    },
+    "Rin Hojo": {
+      "nombre": "Rin Hojo",
+      "apodo": "Rin"
+    },
+    "Shinji Inui": {
+      "nombre": "Shinji Inui",
+      "apodo": "Shinji"
+    },
+    "Kyōichi Sudō": {
+      "nombre": "Kyōichi Sudō",
+      "apodo": "Sudō"
+    },
+    "Kenta Nakamura": {
+      "nombre": "Kenta Nakamura",
+      "apodo": "Kenta"
+    },
+    "Takeshi Nakazato": {
+      "nombre": "Takeshi Nakazato",
+      "apodo": "Nakazato"
+    },
+    "Shingo Shoji": {
+      "nombre": "Shingo Shoji",
+      "apodo": "Shingo"
+    }
+  }
+}

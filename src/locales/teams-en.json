@@ -1,0 +1,96 @@
+{
+  "akina-speedstars": {
+    "nombre": "Akina Speed Stars",
+    "zona": "Mount Akina (Gunma)",
+    "descripcion": "Local Akina team formed by friends. They usually practice as a hobby and host several early duels in the series."
+  },
+  "akagi-redsuns": {
+    "nombre": "Akagi RedSuns",
+    "zona": "Mount Akagi (Gunma)",
+    "descripcion": "One of the most respected teams in Gunma, led by the Takahashi brothers. Known for their discipline and exceptional technique."
+  },
+  "myogi-nightkids": {
+    "nombre": "Myogi NightKids",
+    "zona": "Mount Myogi (Gunma)",
+    "descripcion": "Aggressive team specialized in night racing. Known for their intimidating driving style and mountainous territory."
+  },
+  "project-d": {
+    "nombre": "Project D",
+    "zona": "All of Gunma Prefecture",
+    "descripcion": "The most famous team in Initial D, led by the Takahashi brothers. Their goal was to defeat all teams in Gunma Prefecture."
+  },
+  "emperor": {
+    "nombre": "Emperor",
+    "zona": "Irohazaka (Tochigi)",
+    "descripcion": "Elite team specialized in technical descents. Known for their arrogance and superior skills on Irohazaka curves."
+  },
+  "purple-shadow": {
+    "nombre": "Purple Shadow",
+    "zona": "Akagi (Gunma)",
+    "descripcion": "Mysterious team specialized in night racing. Known for appearing and disappearing like shadows on the mountain."
+  },
+  "toudou-juku": {
+    "nombre": "Toudou Juku",
+    "zona": "Enna Skyline (Kanagawa)",
+    "descripcion": "Professional driving school that trains elite drivers. They combine academic theory with intensive circuit practice."
+  },
+  "sidewinder": {
+    "nombre": "Sidewinder",
+    "zona": "Kanagawa (Bay Area)",
+    "descripcion": "High-level team in Kanagawa with strong organization and resources."
+  },
+  "characters": {
+    "Takumi Fujiwara": {
+      "nombre": "Takumi Fujiwara",
+      "apodo": "The AE86 Ghost"
+    },
+    "Ryosuke Takahashi": {
+      "nombre": "Ryosuke Takahashi",
+      "apodo": "White Comet of Akagi"
+    },
+    "Keisuke Takahashi": {
+      "nombre": "Keisuke Takahashi",
+      "apodo": "Rotary Brother"
+    },
+    "Bunta Fujiwara": {
+      "nombre": "Bunta Fujiwara",
+      "apodo": "The Ghost of Akina"
+    },
+    "Keiichi Tsuchiya": {
+      "nombre": "Keiichi Tsuchiya",
+      "apodo": "Drift King"
+    },
+    "Kunimitsu Takahashi": {
+      "nombre": "Kunimitsu Takahashi",
+      "apodo": "Samurai of Drift"
+    },
+    "Go Hojo": {
+      "nombre": "Go Hojo",
+      "apodo": "Go"
+    },
+    "Rin Hojo": {
+      "nombre": "Rin Hojo",
+      "apodo": "Rin"
+    },
+    "Shinji Inui": {
+      "nombre": "Shinji Inui",
+      "apodo": "Shinji"
+    },
+    "Kyōichi Sudō": {
+      "nombre": "Kyōichi Sudō",
+      "apodo": "Sudō"
+    },
+    "Kenta Nakamura": {
+      "nombre": "Kenta Nakamura",
+      "apodo": "Kenta"
+    },
+    "Takeshi Nakazato": {
+      "nombre": "Takeshi Nakazato",
+      "apodo": "Nakazato"
+    },
+    "Shingo Shoji": {
+      "nombre": "Shingo Shoji",
+      "apodo": "Shingo"
+    }
+  }
+}

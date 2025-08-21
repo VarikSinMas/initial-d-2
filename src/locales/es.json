@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "teams": "Equipos",
+    "characters": "Personajes",
+    "legends": "Leyendas",
+    "explore": "Explorar",
+    "exploreTeams": "Explorar Equipos"
+  },
+  "hero": {
+    "title": "Initial D",
+    "subtitle": "Leyendas del Touge",
+    "description": "Un viaje visual por los equipos, zonas y pilotos que definieron la cultura del drift en Japón.",
+    "modernExperience": "Experiencia moderna y minimalista.",
+    "exploreTeams": "Explorar Equipos",
+    "legendsOfDrift": "Leyendas del Drift",
+    "scrollToExplore": "Scroll para explorar"
+  },
+  "home": {
+    "exploreTeams": "Explora los Equipos",
+    "exploreTeamsDesc": "Sumérgete en la historia de los equipos más legendarios del drifting japonés. Cada uno tiene su propia historia, zona y estilo único.",
+    "mainCharacters": "Personajes Principales", 
+    "mainCharactersDesc": "Los protagonistas que definieron la historia de Initial D y revolucionaron el mundo del drifting en Japón.",
+    "legendsOfDrifting": "Leyendas del Drifting",
+    "legendsOfDriftingDesc": "Los maestros que cimentaron la técnica y filosofía del drift. Sus enseñanzas siguen influyendo a las nuevas generaciones.",
+    "legendaryTeams": "Equipos Legendarios",
+    "legendaryTeamsDesc": "Descubre los equipos que marcaron una época en el mundo del drifting, desde Project D hasta los equipos locales más influyentes.",
+    "driftZones": "Zonas de Drift", 
+    "driftZonesDesc": "Explora las rutas de montaña más famosas donde se forjaron las leyendas. Cada zona tiene su propio carácter y desafíos únicos.",
+    "featuredMembers": "Miembros Destacados",
+    "featuredMembersDesc": "Conoce a los pilotos, mecánicos y estrategas que formaron parte de estos equipos legendarios y sus contribuciones al deporte.",
+    "stats": {
+      "legendaryTeams": "Equipos Legendarios",
+      "driftZones": "Zonas de Drift", 
+      "epicStories": "Historias Épicas"
+    }
+  },
+  "characters": {
+    "takumi": {
+      "name": "Takumi Fujiwara",
+      "description": "El protagonista absoluto de Initial D. Hijo de Bunta Fujiwara, repartidor de tofu que se convierte en leyenda del drifting con su Toyota AE86 Trueno. Su técnica es completamente natural e instintiva, aprendida durante años de repartir tofu en el Monte Akina.",
+      "tags": {
+        "0": "Protagonista",
+        "1": "AE86 Trueno"
+      }
+    },
+    "keisuke": {
+      "name": "Keisuke Takahashi", 
+      "description": "El líder de Project D y piloto del Mazda RX-7 FD3S. Hermano mayor de Ryosuke, especialista en subidas con un estilo agresivo y directo. Su rivalidad con Takumi es fundamental para el desarrollo de ambos personajes.",
+      "tags": {
+        "0": "Líder",
+        "1": "RX-7 FD3S"
+      }
+    },
+    "ryosuke": {
+      "name": "Ryosuke Takahashi",
+      "description": "El cerebro del Project D y estratega brillante. Piloto del Mazda RX-7 FC3S, estudió medicina y es un genio del análisis de datos. Su enfoque metódico y analítico contrasta con el estilo instintivo de Takumi.",
+      "tags": {
+        "0": "Estratega",
+        "1": "RX-7 FC3S"
+      }
+    },
+    "bunta": {
+      "name": "Bunta Fujiwara",
+      "description": "El padre de Takumi y propietario de la tienda de tofu. Ex-piloto legendario conocido como \"El Fantasma del Monte Akina\". Entrena a su hijo de manera indirecta durante años de repartir tofu en condiciones adversas.",
+      "tags": {
+        "0": "Mentor",
+        "1": "Ex-Piloto"
+      }
+    }
+  },
+  "legends": {
+    "keiichi": {
+      "name": "Keiichi Tsuchiya",
+      "description": "Conocido como el \"Drift King\", Tsuchiya es la figura más importante en la popularización del drifting moderno. Nacido en 1956 en Gunma, revolucionó la técnica del drifting en las carreteras de montaña de Japón durante la década de 1980, especialmente en el Monte Haruna que inspiró el Monte Akina de Initial D.",
+      "tags": {
+        "0": "Drift King",
+        "1": "Monte Haruna"
+      }
+    },
+    "kunimitsu": {
+      "name": "Kunimitsu Takahashi",
+      "description": "El \"Samurái del Drift\" que combinó la precisión técnica con la elegancia japonesa. Piloto legendario que estableció estándares de estilo y técnica en el drifting. Su influencia en la cultura del drift japonés es comparable a la de Tsuchiya, creando un legado que perdura hasta hoy.",
+      "tags": {
+        "0": "Samurái",
+        "1": "Estilo"
+      }
+    }
+  },
+    "sidebar": {
+    "teams": "Equipos",
+    "legends": "Leyendas",
+    "legendOfDrift": "Leyenda del Drift",
+    "teamsAndLegends": "Equipos y Leyendas para explorar",
+    "viewAll": "Ver Todos",
+    "exploreLegends": "Explorar Leyendas"
+  },
+  "legends": {
+    "motorsportLegend": "Leyenda del Automovilismo"
+  },
+  "common": {
+    "age": "Edad",
+    "height": "Altura",
+    "weight": "Peso",
+    "nationality": "Nacionalidad",
+    "birth": "Nacimiento",
+    "death": "Fallecimiento",
+    "years": "años",
+    "biography": "Biografía",
+    "personality": "Personalidad",
+    "philosophy": "Filosofía",
+    "trajectory": "Trayectoria", 
+    "influence": "Influencia",
+    "initialDRelation": "Relación con Initial D",
+    "legacy": "Legado",
+    "achievements": "Logros Destacados",
+    "specialties": "Especialidades",
+    "curiosities": "Curiosidades",
+    "references": "Referencias",
+    "teamMembers": "Miembros del Equipo",
+    "history": "Historia",
+    "philosophy": "Filosofía",
+    "modifications": "Modificaciones",
+    "motor": "Motor",
+    "power": "Potencia",
+    "traction": "Tracción",
+    "transmission": "Transmisión",
+    "color": "Color",
+    "year": "Año",
+    "use": "Uso",
+    "style": "Estilo",
+    "displacement": "Cilindrada",
+    "personality": "Personalidad",
+    "trajectory": "Trayectoria",
+    "influence": "Influencia",
+    "initialDRelation": "Relación con Initial D",
+    "nationality": "Nacionalidad",
+    "birth": "Nacimiento",
+    "death": "Fallecimiento"
+  }
+}

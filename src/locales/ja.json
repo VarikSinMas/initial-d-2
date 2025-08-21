@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "teams": "チーム",
+    "characters": "キャラクター",
+    "legends": "レジェンド",
+    "explore": "探索",
+    "exploreTeams": "チームを探索"
+  },
+  "hero": {
+    "title": "頭文字D",
+    "subtitle": "峠の伝説",
+    "description": "日本のドリフト文化を定義したチーム、エリア、ドライバーたちの視覚的な旅。",
+    "modernExperience": "モダンでミニマルな体験。",
+    "exploreTeams": "チームを探索",
+    "legendsOfDrift": "ドリフトの伝説",
+    "scrollToExplore": "スクロールして探索"
+  },
+  "home": {
+    "exploreTeams": "チームを探索",
+    "exploreTeamsDesc": "日本で最も伝説的なドリフトチームの歴史に飛び込もう。それぞれが独自の歴史、エリア、そしてユニークなスタイルを持っています。",
+    "mainCharacters": "主要キャラクター",
+    "mainCharactersDesc": "頭文字Dの歴史を定義し、日本のドリフト世界に革命をもたらした主人公たち。",
+    "legendsOfDrifting": "ドリフト伝説",
+    "legendsOfDriftingDesc": "ドリフトの技術と哲学の基礎を築いたマスターたち。彼らの教えは今でも新世代に影響を与え続けています。",
+    "legendaryTeams": "伝説のチーム",
+    "legendaryTeamsDesc": "プロジェクトDから最も影響力のあるローカルチームまで、ドリフト界で時代を築いたチームを発見しよう。",
+    "driftZones": "ドリフトゾーン",
+    "driftZonesDesc": "伝説が生まれた最も有名な山道を探索しよう。各ゾーンには独自の特徴とユニークな挑戦があります。",
+    "featuredMembers": "注目メンバー",
+    "featuredMembersDesc": "これらの伝説的なチームの一員となったドライバー、メカニック、戦略家たちとスポーツへの貢献を知ろう。",
+    "stats": {
+      "legendaryTeams": "伝説のチーム",
+      "driftZones": "ドリフトゾーン",
+      "epicStories": "壮大な物語"
+    }
+  },
+  "characters": {
+    "takumi": {
+      "name": "藤原拓海",
+      "description": "頭文字Dの絶対的な主人公。藤原文太の息子で、豆腐配達員からトヨタAE86トレノでドリフトの伝説となった。彼の技術は完全に自然で直感的であり、秋名山で豆腐を配達した年月を通じて学んだものです。",
+      "tags": {
+        "0": "主人公",
+        "1": "AE86トレノ"
+      }
+    },
+    "keisuke": {
+      "name": "高橋啓介",
+      "description": "プロジェクトDのリーダーでマツダRX-7 FD3Sのパイロット。涼介の兄で、アグレッシブで直接的なスタイルでヒルクライムを専門とする。拓海との競争は両キャラクターの発展に不可欠です。",
+      "tags": {
+        "0": "リーダー",
+        "1": "RX-7 FD3S"
+      }
+    },
+    "ryosuke": {
+      "name": "高橋涼介",
+      "description": "プロジェクトDの頭脳であり優秀な戦略家。マツダRX-7 FC3Sのパイロットで、医学を学びデータ分析の天才。彼の方法的で分析的なアプローチは拓海の直感的なスタイルと対照的です。",
+      "tags": {
+        "0": "戦略家",
+        "1": "RX-7 FC3S"
+      }
+    },
+    "bunta": {
+      "name": "藤原文太",
+      "description": "拓海の父親で豆腐店の店主。「秋名山の幽霊」として知られる伝説的な元パイロット。悪条件での豆腐配達の年月を通じて息子を間接的に訓練した。",
+      "tags": {
+        "0": "メンター",
+        "1": "元パイロット"
+      }
+    }
+  },
+  "legends": {
+    "keiichi": {
+      "name": "土屋圭市",
+      "description": "「ドリフトキング」として知られる土屋は、現代ドリフトの普及において最も重要な人物です。1956年群馬県生まれで、1980年代に日本の山道でドリフト技術に革命をもたらし、特に頭文字Dの秋名山にインスピレーションを与えた榛名山で活躍しました。",
+      "tags": {
+        "0": "ドリフトキング",
+        "1": "榛名山"
+      }
+    },
+    "kunimitsu": {
+      "name": "高橋国光",
+      "description": "技術的精密さと日本の優雅さを組み合わせた「ドリフトのサムライ」。ドリフトにおけるスタイルと技術の基準を確立した伝説的パイロット。日本のドリフト文化への影響は土屋に匹敵し、今日まで続く遺産を築きました。",
+      "tags": {
+        "0": "サムライ",
+        "1": "スタイル"
+      }
+    }
+  },
+  "sidebar": {
+    "teams": "チーム",
+    "legends": "レジェンド",
+    "legendOfDrift": "ドリフト伝説",
+    "teamsAndLegends": "探索するチームとレジェンド",
+    "viewAll": "すべて表示",
+    "exploreLegends": "レジェンドを探索"
+  },
+  "legends": {
+    "motorsportLegend": "モータースポーツの伝説"
+  },
+  "common": {
+    "age": "年齢",
+    "height": "身長",
+    "weight": "体重",
+    "nationality": "国籍",
+    "birth": "誕生",
+    "death": "死亡",
+    "years": "歳",
+    "biography": "経歴",
+    "personality": "性格",
+    "philosophy": "哲学",
+    "trajectory": "軌跡",
+    "influence": "影響",
+    "initialDRelation": "頭文字Dとの関係",
+    "legacy": "遺産",
+    "achievements": "優れた業績",
+    "specialties": "専門分野",
+    "curiosities": "興味深い事実",
+    "references": "参考文献",
+    "teamMembers": "チームメンバー",
+    "history": "歴史",
+    "philosophy": "哲学",
+    "modifications": "改造",
+    "motor": "エンジン",
+    "power": "パワー",
+    "traction": "駆動",
+    "transmission": "トランスミッション",
+    "color": "色",
+    "year": "年",
+    "use": "用途",
+    "style": "スタイル",
+    "displacement": "排気量",
+    "personality": "性格",
+    "trajectory": "経歴",
+    "influence": "影響",
+    "initialDRelation": "頭文字Dとの関係",
+    "nationality": "国籍",
+    "birth": "誕生",
+    "death": "死亡"
+  }
+}
